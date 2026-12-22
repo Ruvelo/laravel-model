@@ -1,0 +1,66 @@
+{
+    "name": "ruvelo/laravel-model",
+    "description": "Eloquent-style models without a database, for Laravel 12 and 13: a drop-in successor to jenssegers/model. Casts, accessors, hidden and fillable attributes, toArray() and toJson().",
+    "keywords": [
+        "laravel",
+        "eloquent",
+        "model",
+        "dto",
+        "data-object",
+        "attributes",
+        "casts"
+    ],
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "François Bultez",
+            "homepage": "https://github.com/francoisbultez",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0"
+    },
+    "require-dev": {
+        "illuminate/database": "^12.0|^13.0",
+        "laravel/pint": "^1.32",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5|^12.0"
+    },
+    "suggest": {
+        "illuminate/database": "For accessors written with Attribute::make(); every Laravel app has it."
+    },
+    "conflict": {
+        "jenssegers/model": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ruvelo\\Model\\": "src/",
+            "Jenssegers\\Model\\": "legacy/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ruvelo\\Model\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "pint --test",
+        "format": "pint",
+        "analyse": "phpstan analyse --memory-limit=1G",
+        "check": [
+            "@lint",
+            "@analyse",
+            "@test"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

@@ -1,0 +1,12 @@
+Laravel Model
+Copyright 2026 Francois Bultez
+
+This package continues jenssegers/model
+(https://github.com/jenssegers/model),
+Copyright Jens Segers, licensed under the MIT License, itself modelled on
+Laravel's Eloquent (https://github.com/laravel/framework, MIT).
+
+It keeps that package's API and class names (Jenssegers\Model\Model and
+Jenssegers\Model\MassAssignmentException), and runs its test suite. The code
+was updated for Laravel 12 and 13; CHANGELOG.md and the README's "What
+changed, on purpose" list how.

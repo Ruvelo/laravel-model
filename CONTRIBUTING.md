@@ -22,7 +22,7 @@ composer check
 
 | Command | What it does |
 |---|---|
-| `composer test` | PHPUnit, through Orchestra Testbench |
+| `composer test` | PHPUnit (plain, no Laravel app needed) |
 | `composer lint` | Code style check (Laravel Pint) |
 | `composer format` | Fix code style |
 | `composer analyse` | Static analysis (PHPStan level 8) |

@@ -14,7 +14,9 @@
 
 # Laravel Model
 
-Classes that work like Eloquent models, with no database behind them: for data from an API, a webhook, a form or a settings blob. Casts, accessors and mutators, hidden and visible attributes, fillable and guarded, `toArray()` and `toJson()`. It's what `jenssegers/model` does. That package stops at Laravel 12: it won't install on Laravel 13. This one is for Laravel 12 and 13, and needs nothing beyond `illuminate/support`.
+Classes that work like Eloquent models, with no database behind them: for data from an API, a webhook, a form or a settings blob. Casts, accessors and mutators, hidden and visible attributes, fillable and guarded, `toArray()` and `toJson()`. It's what `jenssegers/model` does. That package stops at Laravel 12: it won't install on Laravel 13. This one is for Laravel 12 and 13, and needs nothing beyond `illuminate/support` and `illuminate/contracts`, which every Laravel app has.
+
+Built to [the Ruvelo Five](https://ruvelo.github.io/#five): compact, correct, clear, complete, customisable.
 
 ## Quick start
 
@@ -158,7 +160,7 @@ The package ships guidelines for [Laravel Boost](https://github.com/laravel/boos
 ## Requirements
 
 - PHP 8.3+
-- `illuminate/support` 12 or 13 (Laravel 12 or 13, or on its own)
+- `illuminate/support` and `illuminate/contracts` 12 or 13 (Laravel 12 or 13, or on their own)
 
 ## Contributing
 

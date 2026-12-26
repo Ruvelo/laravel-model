@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-26
+
+### Fixed
+
+- `catch (\Jenssegers\Model\MassAssignmentException $e)` catches what `fill()` throws even when nothing has loaded the old name first. A `catch` never autoloads, so the alias is now defined with the exception class itself.
+- README: the package needs `illuminate/contracts` as well as `illuminate/support`. CONTRIBUTING: the tests run on plain PHPUnit, not Testbench.
+
 ## [1.0.0] - 2026-12-22
 
 First release: jenssegers/model's API, for Laravel 12 and 13 on PHP 8.3+.
@@ -30,5 +37,6 @@ First release: jenssegers/model's API, for Laravel 12 and 13 on PHP 8.3+.
 
 - Support for PHP before 8.3 and Laravel before 12.
 
-[Unreleased]: https://github.com/Ruvelo/laravel-model/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Ruvelo/laravel-model/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/Ruvelo/laravel-model/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/Ruvelo/laravel-model/releases/tag/v1.0.0
